@@ -166,7 +166,7 @@ ul#menu li a
   float: left; 
   height: 20px;
   text-decoration: none; 
-  padding: 9px 22px 5px 16px;
+  padding: 9px 16px 5px 12px;
   text-align: center;
   color: #FFF;
   text-transform: uppercase;
@@ -174,7 +174,7 @@ ul#menu li a
 
 ul#menu li.selected a
 { height: 20px;
-  padding: 7px 22px 4px 16px;}
+  padding: 7px 16px 4px 12px;}
 
 ul#menu li.selected
 { margin: 7px 0 0 0;
@@ -315,3 +315,9 @@ table tr td
 { background: #FFF;
   color: #47433F;
   border-top: 1px solid #FFF;}
+#content .editorial-roles
+{ font-size: 128%;
+  line-height: 1.7em;}
+
+#content .editorial-roles li
+{ margin-bottom: 16px;}
