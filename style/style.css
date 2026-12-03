@@ -149,11 +149,15 @@ ol li
   padding-left: 4px;} 
 
 ul#menu
-{ float: right;
+{ display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+  width: 100%;
+  padding: 0;
   margin: 0px;}
 
 ul#menu li
-{ float: left;
+{ flex: 0 0 auto;
   margin: 5px 0 0 0;
   padding: 0 0 0 6px;
   list-style: none;}
@@ -163,10 +167,10 @@ ul#menu li a
   font-family: serif;
   font-size: 100%;
   display: block; 
-  float: left; 
+  white-space: nowrap;
   height: 20px;
   text-decoration: none; 
-  padding: 9px 16px 5px 12px;
+  padding: 9px 12px 5px 10px;
   text-align: center;
   color: #FFF;
   text-transform: uppercase;
@@ -174,7 +178,7 @@ ul#menu li a
 
 ul#menu li.selected a
 { height: 20px;
-  padding: 7px 16px 4px 12px;}
+  padding: 7px 12px 4px 10px;}
 
 ul#menu li.selected
 { margin: 7px 0 0 0;
